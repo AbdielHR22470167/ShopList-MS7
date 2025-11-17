@@ -1,0 +1,1 @@
+Primera versión funcional del programa ShopList para hacer una lista de compras
